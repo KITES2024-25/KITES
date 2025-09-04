@@ -1,0 +1,180 @@
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+h1 {
+    font-size: 3vw;
+    color: rgb(119, 25, 25);
+    text-align: center;
+}
+
+nav {
+    /* width: 93vw; */
+    height: 5vw;
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    background-color: rgb(126, 91, 255);
+    margin-bottom: 0.5vw;
+    padding-left: 5vw;
+    border-bottom: 0.5vw solid rgb(119, 25, 25);
+}
+
+nav img {
+    width: 40%;
+    height: 90%;
+}
+
+section {
+    background-color: rgb(126, 91, 255);
+    width: 93vw;
+    /* margin: 3vw 0; */
+    padding: 1.5vw;
+    font-size: 1.5vw;
+    text-align: center;
+    font-weight: 600;
+}
+
+section ol {
+    display: inline-flex;
+    list-style-type: none;
+}
+
+section li {
+    margin: 2vw;
+    width: 15vw;
+    background-color: white;
+    padding: 2vw 2vw;
+    border-left: 0.5vw solid rgb(119, 25, 25);
+}
+
+section li:hover {
+    background-color: yellow;
+}
+
+article h1 {
+    /* text-shadow: 0.2vw 0.2vw white; */
+    font-size: 3.5vw;
+}
+
+article {
+    width: 93vw;
+    background-image: linear-gradient(to right, white, rgb(126, 91, 255));
+    font-size: 1.5vw;
+    padding: 2vw;
+    margin: 3vw 0;
+    display: inline-flex;
+    font-weight: 700;
+}
+
+article ul {
+    list-style-type: none;
+}
+
+article li {
+    /* background-color: white; */
+    display: block;
+    border-left: 0.5vw solid rgb(119, 25, 25);
+}
+
+article li:hover {
+    font-weight: 500;
+    background-color: yellow;
+}
+
+footer {
+    background-color: rgb(126, 91, 255);
+    width: 93vw;
+    height: 45vh;
+    margin: 3vw 0;
+    padding: 2vw;
+    font-size: 1.5vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+footer .sec {
+    background-color: white ;
+    width:20vw;
+    padding: 1vw;
+    border-left: 0.5vw solid rgb(119, 25, 25);
+}
+footer .sec:hover{
+    background-color: yellow;
+}
+p {
+    font-size: 1.5vw;
+    margin: 3vw 2vw;
+    text-align: justify;
+    line-height: 2vw;
+    background-image: linear-gradient(to right, white, yellow);
+    padding: 3vw 2vw;
+    border-right: 0.5vw solid rgb(119, 25, 25);
+}
+
+/* navbar */
+
+.main {
+    width: 90%;
+    background-color: rgb(119, 25, 25);
+    list-style-type: none;
+    color: rgb(119, 25, 25);
+    padding-top: 0.5vw;
+    height: 17vh;
+    margin-left: 5vw;
+}
+
+.main li {
+    display: inline-block;
+    margin-left: 6vw;
+    font-weight: 800;
+    font-size: 1.5vw;
+    border-left: 0.5vw solid white;
+    background-color: yellow;
+    width: 15%;
+    text-align: center;
+    height: 10vh;
+}
+.main a{
+    text-decoration: none;
+}
+.main a:hover{
+    color: white;
+}
+.main li:hover {
+    background-color: rgb(126, 91, 255);
+    color: white;
+}
+
+.course {
+    display: none;
+}
+
+ul li:hover .course {
+    display: block;
+    position: absolute;
+    margin-top: 13px;
+    margin-left: -15px;
+}
+
+.kids {
+    width: 65%;
+    height: 75vh;
+    margin: 5vw 5;
+    margin-left: 15vw;
+}
+
+.scrl {
+    background-color: yellow;
+    height: 68vh;
+    margin-top: 3vw;
+    padding-top: 2vw;
+
+}
+
+.scrl img {
+    width: 100vh;
+    height: 60vh;
+    margin-left: 3vw;
+}
